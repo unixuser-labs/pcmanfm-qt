@@ -580,6 +580,11 @@ void Settings::setRecentFilesNumber(int n) {
     if(recentFilesNumber_ == 0) {
         clearRecentFiles();
     }
+    else {
+        while(recentFiles_.size() > recentFilesNumber_) {
+            recentFiles_.removeLast();
+        }
+    }
 }
 
 void Settings::clearRecentFiles() {
