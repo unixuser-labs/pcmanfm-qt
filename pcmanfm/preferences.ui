@@ -965,13 +965,6 @@ lxsudo dbus-run-session -- %s</string>
               </property>
              </widget>
             </item>
-            <item>
-             <widget class="QCheckBox" name="templateRunApp">
-              <property name="text">
-               <string>Run default application after creation from template</string>
-              </property>
-             </widget>
-            </item>
            </layout>
           </widget>
          </item>

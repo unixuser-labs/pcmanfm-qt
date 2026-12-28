@@ -415,11 +415,6 @@ void PreferencesDialog::initAdvancedPage(Settings& settings) {
     ui.onlyUserTemplates->setChecked(settings.onlyUserTemplates());
     ui.templateTypeOnce->setChecked(settings.templateTypeOnce());
 
-    ui.templateRunApp->setChecked(settings.templateRunApp());
-
-    // FIXME: Hide options that we don't support yet.
-    ui.templateRunApp->hide();
-
     ui.maxSearchHistory->setValue(settings.maxSearchHistory());
     ui.incrementalSearch->setChecked(settings.incrementalSearch());
 }
@@ -560,7 +555,6 @@ void PreferencesDialog::applyAdvancedPage(Settings& settings) {
 
     settings.setOnlyUserTemplates(ui.onlyUserTemplates->isChecked());
     settings.setTemplateTypeOnce(ui.templateTypeOnce->isChecked());
-    settings.setTemplateRunApp(ui.templateRunApp->isChecked());
 
     settings.setMaxSearchHistory(ui.maxSearchHistory->value());
     settings.setIncrementalSearch(ui.incrementalSearch->isChecked());
